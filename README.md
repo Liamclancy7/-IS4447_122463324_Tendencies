@@ -1,3 +1,6 @@
+Github Repository URL: https://github.com/Liamclancy7/-IS4447_122463324_Tendencies.git
+Expo Link: https://expo.dev/accounts/liamclancy7/projects/HabitTracker/updates/cad5629b-5180-4c8e-ba49-de16e798c95d
+App Name: Tendencies. Option A - Habit Tracker.
 Tendencies is a mobile application, created using React Native and Expo, to assist users in establishing and maintaining good habits. Users can record their daily activities, define objectives, track how long they’re consistently doing things, and group habits into areas like Health, Learning and Mindfulness.
 
 The application has several features.

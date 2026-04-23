@@ -2,6 +2,10 @@
   "expo": {
     "name": "HabitTracker",
     "slug": "HabitTracker",
+    "platforms": [
+      "ios",
+      "android"
+    ],
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -44,6 +48,18 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "6fdf1ccf-86d3-4f58-8bbc-671b35af0f47"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/6fdf1ccf-86d3-4f58-8bbc-671b35af0f47"
     }
   }
 }
